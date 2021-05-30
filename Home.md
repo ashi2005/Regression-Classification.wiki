@@ -1,6 +1,6 @@
 Welcome to the Regression-Classification wiki!
 
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * # SUMMARY AND INTERPRETATIONS
+**# SUMMARY AND INTERPRETATIONS**
 
 #[All domain knowledge is here](https://archive.ics.uci.edu/ml/datasets/Energy+efficiency)
 
